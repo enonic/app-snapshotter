@@ -1,5 +1,5 @@
 [versions]
-asset = "2.0.1"
+asset = "2.1.0"
 http-client = "4.1.0"
 jackson-jr = "2.23.0"
 junit = "6.1.3"
